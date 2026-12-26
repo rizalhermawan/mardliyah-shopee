@@ -346,26 +346,44 @@ src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
 
   <!-- JAVASCRIPT -->
 
-  <script>
 
-    // FOTO PRODUK
+<!-- JAVASCRIPT -->
 
-    document.getElementById("fotoUtama").src = FOTO_UTAMA;
+<script>
+
+  // FOTO PRODUK
+  document.getElementById("fotoUtama").src = FOTO_UTAMA;
 
 
-    // SEMUA TOMBOL MENUJU LINK SHOPEE
+  // SEMUA TOMBOL MENUJU LINK SHOPEE
+  document.querySelectorAll(".shopee-link").forEach(function(tombol) {
 
-    document.querySelectorAll(".shopee-link").forEach(function(tombol) {
+    tombol.href = SHOPEE_LINK;
+    tombol.target = "_blank";
+    tombol.rel = "noopener noreferrer";
 
-      tombol.href = SHOPEE_LINK;
 
-      tombol.target = "_blank";
+    // TRACKING KLIK SHOPEE AFFILIATE
+    tombol.addEventListener("click", function() {
 
-      tombol.rel = "noopener noreferrer";
+      if (typeof fbq === "function") {
+
+        fbq("trackCustom", "ShopeeOutboundClick", {
+
+          product_name: "Celana Formal Pria",
+          destination: SHOPEE_LINK,
+          button_text: tombol.innerText.trim()
+
+        });
+
+      }
 
     });
 
-  </script>
+  });
+
+</script>
+
 
 </body>
 </html>
