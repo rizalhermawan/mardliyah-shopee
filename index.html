@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172235">
+  <title>Celana Formal Pria</title>
+
+  <!-- ==================================================
+       PENGATURAN MUDAH
+       Cukup ubah bagian ini untuk produk berikutnya.
+       1. Ganti link Shopee pada SHOPEE_LINK.
+       2. Ganti foto dengan menimpa file di folder images,
+          gunakan nama file yang sama.
+       ================================================== -->
+  <script>
+    const SHOPEE_LINK = "https://shopee.co.id/product/354366970/27824176272?channel_type=fb&content_source=fb&content_type=REELS&encrypted_payload=pdEZ0iXaF5CCSJawvuci_yu5b2A0kC455rJh0q83U0PDGwyh-FAA1urqkIEjCC0PLpj-Iz5MHu7hIEKfnN4xEFupi8NsnzCCOIIx-lIByvI0Huho5A6or8U4whLXdvsUk7Mf0XWWizJABiRQcqiyOm2ycySFltfYdvIKupeOLJkCCuj1V4trltW1p_KZOLXIUI23rPVcZYtPeJX1J0zDSg&exp_group=rollout&fb_content_id=Q9-wBQHVJ_b9LAk_FehZT3z1TEVSiYvn0ITMs1RGLTyEpGyoRuC--JNaxyHQzFUBD_oc&fbclid=IwY2xjawWcytpleHRuA2FlbQIxMABwZG9mAWJyaWQRMUdYY0J6dmJpSDlHYVhNNG5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf2lZj0ULFoNi4if6l4aX1Sgv0dtw4Xi5CzFjxNEQf_1AbODDLE1NByQP9pXg_aem_RJcuIm7swf5xN47jHQoqPQ&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElgAAAAxaVHfMG5xr09QK0siLJ6oIgdZqtroSLOBexm8dszOmZXdfRsxefDSaVfWh7RDfpqngFvmnvDLg0jpWHhZ6072HjA0WxgAjxCb4U14h6dxcjj-TgEfVJWHMTHKgUT9TT4deuf5LFMoAcetxDjvYwbsMwfFz3Myy-wkL1OhJYO8P8igg7_nAW11S1q2wPOWmzhtpNQ&mmp_pid=an_11314211830&uls_trackid=57fbg0hj013d&utm_campaign=id_5J5QpBOOjIb-fbcontent_pdEZ0iXaF5CCSJawvuci.yu5b2A0kC455rJh0q83U0PDGwyh%7EFAA1urqkIEjCC0PLpj%7EIz5MHu7hIEKfnN4xEFupi8NsnzCCOIIx%7ElIByvI0Huho5A6or8U4whLXdvsUk7Mf0XWWizJABiRQcqiyOm2ycySFltfYdvIKupeOLJkCCuj1V4trltW1p.KZOLXIUI23rPVcZYtPeJX1J0zDSg&utm_content=clnformalDS26----&utm_medium=affiliates&utm_source=an_11314211830&utm_term=g3171urnh2sq";
+
+    // Nama file foto. Untuk mengganti foto, cukup replace file di folder images
+    // dengan file baru yang memakai nama sama.
+    const FOTO_UTAMA = "images/product-grey.webp";
+    const FOTO_KEDUA = "images/product-black.webp";
+    const FOTO_VARIAN = "images/variants.webp";
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #202938; background: #f6f7f8; line-height: 1.5; }
+    .container { width: min(100% - 32px, 760px); margin: auto; }
+    header { background: #172235; color: white; padding: 15px 0; }
+    .brand { font-size: 14px; font-weight: 800; letter-spacing: 2px; }
+    .hero { padding: 24px 0 28px; }
+    .main-photo { width: 100%; display: block; border-radius: 14px; background: #e7e7e7; }
+    .tag { display: inline-block; margin-top: 20px; padding: 5px 10px; border-radius: 20px; background: #f0e5cc; color: #73551d; font-size: 11px; font-weight: 700; }
+    h1 { font-size: clamp(28px, 7vw, 38px); line-height: 1.15; margin: 10px 0; color: #172235; }
+    .intro { color: #657080; font-size: 15px; margin: 0 0 18px; }
+    .buy { display: block; text-align: center; text-decoration: none; color: #172235; background: #f0bd54; padding: 15px 18px; border-radius: 9px; font-size: 15px; font-weight: 800; }
+    .buy:hover { background: #e6ad38; }
+    .section { background: white; padding: 24px 0; margin-top: 12px; }
+    h2 { font-size: 21px; margin: 0 0 14px; color: #172235; }
+    .points { padding-left: 20px; margin: 0; color: #4e5968; }
+    .points li { margin: 8px 0; }
+    .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .photo-grid img { width: 100%; border-radius: 10px; display: block; }
+    .variant-img { width: 100%; display: block; border: 1px solid #e6e7e9; border-radius: 9px; }
+    .small { color: #78818d; font-size: 12px; margin: 12px 0 0; }
+    footer { text-align: center; padding: 25px 0 95px; color: #8a929d; font-size: 11px; }
+    .sticky { position: fixed; bottom: 0; left: 0; right: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(246,247,248,.96); border-top: 1px solid #e4e6e9; }
+    .sticky .container { width: min(100%, 760px); }
+    @media (min-width: 650px) {
+      .hero { padding-top: 34px; }
+      .main-photo { max-height: 620px; object-fit: contain; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">PILIHAN GAYA PRIA</div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <img id="fotoUtama" class="main-photo" alt="Celana formal pria warna abu-abu">
+      <span class="tag">CELANA FORMAL PRIA</span>
+      <h1>Tampil rapi untuk berbagai aktivitas.</h1>
+      <p class="intro">Celana panjang pria dengan model formal yang mudah dipadukan untuk bekerja, acara, maupun aktivitas sehari-hari.</p>
+      <a class="buy shopee-link" href="#">Lihat produk di Shopee ↗</a>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Informasi produk</h2>
+        <ul class="points">
+          <li>Bahan semi woll, sesuai keterangan penjual.</li>
+          <li>Bahan melar.</li>
+          <li>Anti kusut dan mudah dicuci, sesuai keterangan penjual.</li>
+          <li>Nyaman dipakai dan jahitan rapi, sesuai keterangan penjual.</li>
+          <li>Pilihan warna: hitam, abu-abu, abu tua, abu muda, krem, dan navy.</li>
+          <li>Pilihan ukuran tercantum: 27–42.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Pilihan tampilan</h2>
+        <div class="photo-grid">
+          <img id="fotoAbu" alt="Celana formal pria warna abu-abu">
+          <img id="fotoHitam" alt="Celana formal pria warna hitam">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Warna dan ukuran</h2>
+        <img id="fotoVarian" class="variant-img" alt="Pilihan warna dan ukuran celana">
+        <p class="small">Pastikan warna, ukuran, harga, dan stok yang tersedia sebelum checkout. Informasi terbaru mengikuti halaman penjual di Shopee.</p>
+        <a class="buy shopee-link" href="#" style="margin-top:18px">Cek pilihan di Shopee ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Halaman informasi produk afiliasi. Pembelian dan transaksi dilakukan di Shopee.
+  </footer>
+
+  <div class="sticky">
+    <div class="container">
+      <a class="buy shopee-link" href="#">Beli / Cek produk di Shopee ↗</a>
+    </div>
+  </div>
+
+  <script>
+    // Menghubungkan pengaturan di bagian atas dengan tampilan halaman.
+    document.getElementById("fotoUtama").src = FOTO_UTAMA;
+    document.getElementById("fotoAbu").src = FOTO_UTAMA;
+    document.getElementById("fotoHitam").src = FOTO_KEDUA;
+    document.getElementById("fotoVarian").src = FOTO_VARIAN;
+
+    document.querySelectorAll(".shopee-link").forEach(function(tombol) {
+      tombol.href = SHOPEE_LINK;
+      tombol.target = "_blank";
+      tombol.rel = "noopener";
+    });
+  </script>
+</body>
+</html>
