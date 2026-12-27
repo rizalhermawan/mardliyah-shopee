@@ -3,156 +3,36 @@
 <html lang="id">
 <head>
   <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1707660264077262');
-fbq('track', 'PageView');
 
-  /* CTA UTAMA - BELI SEKARANG */
-.buy.primary-cta {
-  background: linear-gradient(
-    110deg,
-    #FFD54A 0%,
-    #FFB300 50%,
-    #FF8F00 100%
-  );
-  color: #402000;
-  border: 1px solid #FFE082;
-  box-shadow: 0 7px 22px rgba(255, 179, 0, 0.35);
-  position: relative;
-  overflow: hidden;
-  animation: ctaPulse 2s ease-in-out infinite;
-}
+   <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}
+    (window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
 
-/* Kilauan bergerak */
-.buy.primary-cta::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -120%;
-  width: 65%;
-  height: 100%;
-  background: linear-gradient(
-    110deg,
-    transparent,
-    rgba(255,255,255,0.55),
-    transparent
-  );
-  transform: skewX(-20deg);
-  animation: ctaShine 3.5s ease-in-out infinite;
-}
+    fbq('init', '1707660264077262');
+    fbq('track', 'PageView');
+  </script>
 
-/* Efek pulse */
-@keyframes ctaPulse {
-  0%, 100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.025);
-  }
-}
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- END META PIXEL CODE -->
 
-/* Efek shine */
-@keyframes ctaShine {
-  0%, 55% {
-    left: -120%;
-  }
-  100% {
-    left: 150%;
-  }
-}
-
-/* Efek hover */
-.buy.primary-cta:hover {
-  transform: translateY(-3px);
-  filter: brightness(1.05);
-  box-shadow: 0 10px 26px rgba(255, 179, 0, 0.45);
-}
-
-/* Hormati pengaturan reduce motion */
-@media (prefers-reduced-motion: reduce) {
-  .buy.primary-cta {
-    animation: none;
-  }
-
-  .buy.primary-cta::after {
-    animation: none;
-  }
-}
-
-  .promo-info {
-  background: linear-gradient(135deg, #fff8e6, #ffedc2);
-  border: 2px solid #ffc247;
-  border-radius: 16px;
-  padding: 24px 18px;
-  margin: 18px 0;
-  text-align: center;
-}
-
-.promo-label {
-  display: inline-block;
-  background: #e94b2c;
-  color: #fff;
-  font-size: 13px;
-  font-weight: 900;
-  padding: 9px 15px;
-  border-radius: 30px;
-  margin-bottom: 12px;
-}
-
-.promo-info h3 {
-  color: #252525;
-  font-size: 23px;
-  font-weight: 900;
-  margin: 5px 0 8px;
-}
-
-.promo-discount {
-  color: #df3f20;
-  font-size: 30px;
-  font-weight: 1000;
-  margin: 8px 0 14px;
-}
-
-.promo-info p {
-  color: #454545;
-  font-size: 16px;
-  line-height: 1.7;
-  font-weight: 650;
-  margin: 10px 0;
-}
-
-.promo-info strong {
-  color: #df3f20;
-  font-weight: 900;
-}
-
-.promo-info .promo-reminder {
-  color: #a83219;
-  font-weight: 850;
-  margin-top: 16px;
-}
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#172235">
+
   <title>Celana Formal Pria</title>
 
-  <!-- ==========================================
-       PENGATURAN MUDAH
-       Ganti link Shopee dan nama file foto di sini.
-       ========================================== -->
+  <!-- PENGATURAN MUDAH -->
   <script>
     const SHOPEE_LINK = "https://s.shopee.co.id/1gLFz8AaVa";
 
@@ -344,6 +224,93 @@ src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
       font-size: 15px;
     }
 
+    /* CTA UTAMA - BELI SEKARANG */
+
+    .buy.primary-cta {
+      background: linear-gradient(
+        110deg,
+        #FFD54A,
+        #FFB300,
+        #FF8F00
+      );
+      color: #402000;
+      border: 1px solid #FFE082;
+      box-shadow: 0 7px 22px rgba(255, 179, 0, 0.35);
+      animation: ctaPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes ctaPulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 7px 22px rgba(255, 179, 0, 0.30);
+      }
+
+      50% {
+        transform: scale(1.025);
+        box-shadow: 0 10px 28px rgba(255, 179, 0, 0.48);
+      }
+    }
+
+    .buy.primary-cta:hover {
+      filter: brightness(1.05);
+      transform: translateY(-2px);
+    }
+
+    /* PROMO VOUCHER */
+
+    .promo-info {
+      background: linear-gradient(135deg, #fff8e6, #ffedc2);
+      border: 2px solid #ffc247;
+      border-radius: 16px;
+      padding: 24px 18px;
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .promo-label {
+      display: inline-block;
+      background: #e94b2c;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      padding: 9px 15px;
+      border-radius: 30px;
+      margin-bottom: 12px;
+    }
+
+    .promo-info h3 {
+      color: #252525;
+      font-size: 23px;
+      font-weight: 900;
+      margin: 5px 0 8px;
+    }
+
+    .promo-discount {
+      color: #df3f20;
+      font-size: 30px;
+      font-weight: 900;
+      margin: 8px 0 14px;
+    }
+
+    .promo-info p {
+      color: #454545;
+      font-size: 16px;
+      line-height: 1.7;
+      font-weight: 700;
+      margin: 10px 0;
+    }
+
+    .promo-info strong {
+      color: #df3f20;
+      font-weight: 900;
+    }
+
+    .promo-info .promo-reminder {
+      color: #a83219;
+      font-weight: 800;
+      margin-top: 16px;
+    }
+
     @media (min-width: 650px) {
       .hero {
         padding-top: 34px;
@@ -358,6 +325,10 @@ src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
     @media (prefers-reduced-motion: reduce) {
       .buy {
         transition: none;
+      }
+
+      .buy.primary-cta {
+        animation: none;
       }
     }
   </style>
@@ -403,7 +374,6 @@ src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
 
     </section>
 
-
     <!-- INFORMASI PRODUK -->
 
     <section class="section">
@@ -422,113 +392,106 @@ src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
       </div>
     </section>
 
+    <!-- INFORMASI PENTING -->
 
-<!-- INFORMASI PENTING -->
+    <section class="section">
+      <div class="container">
 
-<section class="section">
-  <div class="container">
+        <h2>PENTING: JANGAN LEWATKAN VOUCHER!</h2>
 
-    <h2>PENTING: JANGAN LEWATKAN VOUCHER!</h2>
+        <div class="promo-info">
 
-    <div class="promo-info">
-      <div class="promo-label">
-        🎁 VOUCHER SPESIAL SOSIAL MEDIA
+          <div class="promo-label">
+            🎁 VOUCHER SPESIAL SOSIAL MEDIA
+          </div>
+
+          <h3>
+            BELANJA LEBIH HEMAT!
+          </h3>
+
+          <div class="promo-discount">
+            DISKON HINGGA 10%
+          </div>
+
+          <p>
+            Ada kesempatan mendapatkan voucher spesial
+            sosial media dengan potongan harga hingga
+            <strong>10%</strong>.
+          </p>
+
+          <p class="promo-reminder">
+            🔥 Jangan sampai terlewat! Cek produk,
+            periksa voucher yang tersedia, dan manfaatkan
+            promonya sebelum checkout di Shopee.
+          </p>
+
+        </div>
+
+        <a
+          class="buy shopee-link"
+          href="#"
+          style="margin-top:18px"
+        >
+          CEK VOUCHER & BELI DI SHOPEE
+        </a>
+
       </div>
-
-      <h3>
-        BELANJA LEBIH HEMAT!
-      </h3>
-
-      <div class="promo-discount">
-        DISKON HINGGA 10%
-      </div>
-
-      <p>
-        Ada kesempatan mendapatkan voucher spesial
-        sosial media dengan potongan harga hingga
-        <strong>10%</strong>.
-      </p>
-
-      <p class="promo-reminder">
-        🔥 Jangan sampai terlewat! Cek produk,
-        periksa voucher yang tersedia, dan manfaatkan
-        promonya sebelum checkout di Shopee.
-      </p>
-    </div>
-
-    <a
-      class="buy shopee-link"
-      href="#"
-      style="margin-top:18px"
-    >
-      CEK VOUCHER & BELI DI SHOPEE
-    </a>
-
-  </div>
-</section>
+    </section>
 
   </main>
-
 
   <footer>
     Lakukan pembelian hanya di Shopee.
     Bisa BAYAR DI TEMPAT / COD sesuai ketersediaan.
   </footer>
 
-
   <!-- STICKY CTA -->
 
   <div class="sticky">
     <div class="container">
 
-      <a class="buy shopee-link primary-cta"
-        KLAIM VOUCHER DAN BELI SEKARANG
+      <a
+        class="buy shopee-link primary-cta"
+        href="#"
+      >
+        KLAIM VOUCHER & BELI SEKARANG
       </a>
 
     </div>
   </div>
 
-
   <!-- JAVASCRIPT -->
 
+  <script>
 
-<!-- JAVASCRIPT -->
+    // FOTO PRODUK
+    document.getElementById("fotoUtama").src = FOTO_UTAMA;
 
-<script>
+    // SEMUA TOMBOL MENUJU LINK SHOPEE
+    document.querySelectorAll(".shopee-link").forEach(function(tombol) {
 
-  // FOTO PRODUK
-  document.getElementById("fotoUtama").src = FOTO_UTAMA;
+      tombol.href = SHOPEE_LINK;
+      tombol.target = "_blank";
+      tombol.rel = "noopener noreferrer";
 
+      // TRACKING KLIK SHOPEE AFFILIATE
+      tombol.addEventListener("click", function() {
 
-  // SEMUA TOMBOL MENUJU LINK SHOPEE
-  document.querySelectorAll(".shopee-link").forEach(function(tombol) {
+        if (typeof fbq === "function") {
 
-    tombol.href = SHOPEE_LINK;
-    tombol.target = "_blank";
-    tombol.rel = "noopener noreferrer";
+          fbq("trackCustom", "ShopeeOutboundClick", {
+            product_name: "Celana Formal Pria",
+            destination: SHOPEE_LINK,
+            button_text: tombol.innerText.trim()
+          });
 
+        }
 
-    // TRACKING KLIK SHOPEE AFFILIATE
-    tombol.addEventListener("click", function() {
-
-      if (typeof fbq === "function") {
-
-        fbq("trackCustom", "ShopeeOutboundClick", {
-
-          product_name: "Celana Formal Pria",
-          destination: SHOPEE_LINK,
-          button_text: tombol.innerText.trim()
-
-        });
-
-      }
+      });
 
     });
 
-  });
-
-</script>
-
+  </script>
 
 </body>
 </html>
