@@ -14,6 +14,131 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1707660264077262');
 fbq('track', 'PageView');
+
+  /* CTA UTAMA - BELI SEKARANG */
+.buy.primary-cta {
+  background: linear-gradient(
+    110deg,
+    #FFD54A 0%,
+    #FFB300 50%,
+    #FF8F00 100%
+  );
+  color: #402000;
+  border: 1px solid #FFE082;
+  box-shadow: 0 7px 22px rgba(255, 179, 0, 0.35);
+  position: relative;
+  overflow: hidden;
+  animation: ctaPulse 2s ease-in-out infinite;
+}
+
+/* Kilauan bergerak */
+.buy.primary-cta::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255,255,255,0.55),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: ctaShine 3.5s ease-in-out infinite;
+}
+
+/* Efek pulse */
+@keyframes ctaPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.025);
+  }
+}
+
+/* Efek shine */
+@keyframes ctaShine {
+  0%, 55% {
+    left: -120%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* Efek hover */
+.buy.primary-cta:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.05);
+  box-shadow: 0 10px 26px rgba(255, 179, 0, 0.45);
+}
+
+/* Hormati pengaturan reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .buy.primary-cta {
+    animation: none;
+  }
+
+  .buy.primary-cta::after {
+    animation: none;
+  }
+}
+
+  .promo-info {
+  background: linear-gradient(135deg, #fff8e6, #ffedc2);
+  border: 2px solid #ffc247;
+  border-radius: 16px;
+  padding: 24px 18px;
+  margin: 18px 0;
+  text-align: center;
+}
+
+.promo-label {
+  display: inline-block;
+  background: #e94b2c;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 900;
+  padding: 9px 15px;
+  border-radius: 30px;
+  margin-bottom: 12px;
+}
+
+.promo-info h3 {
+  color: #252525;
+  font-size: 23px;
+  font-weight: 900;
+  margin: 5px 0 8px;
+}
+
+.promo-discount {
+  color: #df3f20;
+  font-size: 30px;
+  font-weight: 1000;
+  margin: 8px 0 14px;
+}
+
+.promo-info p {
+  color: #454545;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 650;
+  margin: 10px 0;
+}
+
+.promo-info strong {
+  color: #df3f20;
+  font-weight: 900;
+}
+
+.promo-info .promo-reminder {
+  color: #a83219;
+  font-weight: 850;
+  margin-top: 16px;
+}
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
@@ -298,29 +423,49 @@ src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
     </section>
 
 
-    <!-- INFORMASI PENTING -->
+<!-- INFORMASI PENTING -->
 
-    <section class="section">
-      <div class="container">
+<section class="section">
+  <div class="container">
 
-        <h2>PENTING</h2>
+    <h2>PENTING: JANGAN LEWATKAN VOUCHER!</h2>
 
-        <p class="small">
-          Pastikan warna, ukuran, harga, dan stok yang tersedia
-          sebelum checkout. Informasi terbaru mengikuti
-          halaman penjual di Shopee.
-        </p>
-
-        <a
-          class="buy shopee-link"
-          href="#"
-          style="margin-top:18px"
-        >
-          CEK PILIHAN DI SHOPEE
-        </a>
-
+    <div class="promo-info">
+      <div class="promo-label">
+        🎁 VOUCHER SPESIAL SOSIAL MEDIA
       </div>
-    </section>
+
+      <h3>
+        BELANJA LEBIH HEMAT!
+      </h3>
+
+      <div class="promo-discount">
+        DISKON HINGGA 10%
+      </div>
+
+      <p>
+        Ada kesempatan mendapatkan voucher spesial
+        sosial media dengan potongan harga hingga
+        <strong>10%</strong>.
+      </p>
+
+      <p class="promo-reminder">
+        🔥 Jangan sampai terlewat! Cek produk,
+        periksa voucher yang tersedia, dan manfaatkan
+        promonya sebelum checkout di Shopee.
+      </p>
+    </div>
+
+    <a
+      class="buy shopee-link"
+      href="#"
+      style="margin-top:18px"
+    >
+      CEK VOUCHER & BELI DI SHOPEE
+    </a>
+
+  </div>
+</section>
 
   </main>
 
@@ -336,8 +481,8 @@ src="https://www.facebook.com/tr?id=1707660264077262&ev=PageView&noscript=1"
   <div class="sticky">
     <div class="container">
 
-      <a class="buy shopee-link" href="#">
-        BELI SEKARANG DI SHOPEE
+      <a class="buy shopee-link primary-cta"
+        KLAIM VOUCHER DAN BELI SEKARANG
       </a>
 
     </div>
